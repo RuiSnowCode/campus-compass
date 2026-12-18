@@ -1,5 +1,9 @@
 # 学径 · 个人学习与校园信息导航
 
+> **在线访问**：<https://ruisnowcode.github.io/campus-compass/>
+>
+> GitHub 仓库：<https://github.com/RuiSnowCode/campus-compass>
+
 面向档案学专业的学弟学妹，把三件事收在一条安静的小径上：
 
 - **个人笔记**：按课程与学习方向整理的 **18 份个人笔记 PDF**（共 564 页）。桌面端在站内直接翻阅，手机端提供真实封面与打开 / 下载按钮。
