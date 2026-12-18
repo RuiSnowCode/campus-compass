@@ -1,0 +1,188 @@
+{
+  "importedAt": "2026-12-18",
+  "sourceRoot": "C:\\Dr.X\\Yunnan University",
+  "sourcePath": "C:\\Dr.X\\Yunnan University\\01 对外分享\\档案学全资源2.0_主包\\01 课程笔记资料",
+  "note": "18 份个人笔记 PDF 原样复制；页面元数据（课程/学期）据 PDF 首页与封面整理，更新日期取自源文件修改时间；文件指纹用于核对。",
+  "files": [
+    {
+      "slug": "dang-an-xue-gai-lun",
+      "file": "dang-an-xue-gai-lun.pdf",
+      "sourceRelativePath": "01 对外分享\\档案学全资源2.0_主包\\01 课程笔记资料\\档案学概论\\档案学概论-个人笔记.pdf",
+      "originalId": "093",
+      "size": 991792,
+      "sha256": "ef856bd102c2e7a3140f4b4bce528b8996c1eaf193e9fb524e0e0771006c128d",
+      "pages": 16,
+      "coverSha256": "c320a78d0c6b735388cfd1c8d447ff1646377eef1a3ee9807a7b01da312b177c"
+    },
+    {
+      "slug": "dang-an-guan-li-xue",
+      "file": "dang-an-guan-li-xue.pdf",
+      "sourceRelativePath": "01 对外分享\\档案学全资源2.0_主包\\01 课程笔记资料\\档案管理学\\档案管理学-个人笔记.pdf",
+      "originalId": "095",
+      "size": 990482,
+      "sha256": "d37aa148ea73dd908629d8f347e53b41caec2d8dc5cedddfeec7bb880eb96983",
+      "pages": 16,
+      "coverSha256": "819055add1ff48a49c51658c87edc5888c864e35ab05cf03e0971edfd8fa7126"
+    },
+    {
+      "slug": "dang-an-wen-xian-bian-zuan-xue",
+      "file": "dang-an-wen-xian-bian-zuan-xue.pdf",
+      "sourceRelativePath": "01 对外分享\\档案学全资源2.0_主包\\01 课程笔记资料\\档案文献编纂学\\档案文献编纂学-个人笔记.pdf",
+      "originalId": "094",
+      "size": 13122868,
+      "sha256": "a24798efb29155f608b99a3561f815bbfd7007ac2a4ded425195b1e322dfef16",
+      "pages": 42,
+      "coverSha256": "5f832d32557e4a7c99f8159a457a6ef48056eaf2d392c79c50e82a1e0bec3125"
+    },
+    {
+      "slug": "zhuan-men-dang-an-guan-li",
+      "file": "zhuan-men-dang-an-guan-li.pdf",
+      "sourceRelativePath": "01 对外分享\\档案学全资源2.0_主包\\01 课程笔记资料\\专门档案管理\\专门档案管理-个人笔记.pdf",
+      "originalId": "009",
+      "size": 4246295,
+      "sha256": "1a0b43cf7eead65355a53b00f4e473a7b4d98857430ffc7f58d57248f86467f6",
+      "pages": 74,
+      "coverSha256": "45d5207c6231725cecbac5d15780441200d4882ef130d8f11a40253db3b69bef"
+    },
+    {
+      "slug": "ke-ji-dang-an-guan-li-xue",
+      "file": "ke-ji-dang-an-guan-li-xue.pdf",
+      "sourceRelativePath": "01 对外分享\\档案学全资源2.0_主包\\01 课程笔记资料\\科技档案管理学\\科技档案管理学-个人笔记.pdf",
+      "originalId": "107",
+      "size": 15357078,
+      "sha256": "a1caa0dc56fafb58e2a73ad4ec916cf8b6a92d5f06aae104e37a47f7f11fcb69",
+      "pages": 62,
+      "coverSha256": "ce2a29d7c7f230c235c38c8f9da55514db85cd2a033aa9622d781d91813fbc4b"
+    },
+    {
+      "slug": "dang-an-xin-xi-hua-jian-she",
+      "file": "dang-an-xin-xi-hua-jian-she.pdf",
+      "sourceRelativePath": "01 对外分享\\档案学全资源2.0_主包\\01 课程笔记资料\\档案信息化建设\\档案信息化建设-个人笔记.pdf",
+      "originalId": "090",
+      "size": 3978788,
+      "sha256": "c2e620d6483ca05f7198560c5adfe9275293815597e8243115898affd7c2a627",
+      "pages": 32,
+      "coverSha256": "d001744513c5e19bf1eba09556d0af71dcf5ae4daea1ec25d229ca19cccd0753"
+    },
+    {
+      "slug": "zhong-wai-dang-an-shi-ye-shi",
+      "file": "zhong-wai-dang-an-shi-ye-shi.pdf",
+      "sourceRelativePath": "01 对外分享\\档案学全资源2.0_主包\\01 课程笔记资料\\中外档案事业史\\中外档案事业史-个人笔记.pdf",
+      "originalId": "011",
+      "size": 1655400,
+      "sha256": "0b2ade64360b162a3c8616679e63bc370a1022442c1766e9c52aa73d236ee865",
+      "pages": 32,
+      "coverSha256": "c6f42a8ced1b61aa0a5bbde94cba6d728893025eaac53bbf98b2d396c16131d3"
+    },
+    {
+      "slug": "bao-mi-ji-shu-li-lun-yu-shi-jian",
+      "file": "bao-mi-ji-shu-li-lun-yu-shi-jian.pdf",
+      "sourceRelativePath": "01 对外分享\\档案学全资源2.0_主包\\01 课程笔记资料\\保密技术理论与实践\\保密技术理论与实践-个人笔记.pdf",
+      "originalId": "018",
+      "size": 1268465,
+      "sha256": "04f9093084ae5f9d6f4243342134fc93fe27cb2228e4d6257b954f223b816c47",
+      "pages": 25,
+      "coverSha256": "491fb51e042856f8541ee9da13f164b71e2332f4dff313300d30253037aec925"
+    },
+    {
+      "slug": "gong-gong-wen-hua-fu-wu",
+      "file": "gong-gong-wen-hua-fu-wu.pdf",
+      "sourceRelativePath": "01 对外分享\\档案学全资源2.0_主包\\01 课程笔记资料\\公共文化服务\\公共文化服务-个人笔记.pdf",
+      "originalId": "028",
+      "size": 1239334,
+      "sha256": "ae2d264589441faefc7a29582dc566efd9d7004e72d62171c139b9cd8d4e004a",
+      "pages": 54,
+      "coverSha256": "20a7d7fff4ede63778b540bc2d6041aa52edacf0aa421742b6a49ae02a8ef078"
+    },
+    {
+      "slug": "xin-xi-guan-li-gai-lun",
+      "file": "xin-xi-guan-li-gai-lun.pdf",
+      "sourceRelativePath": "01 对外分享\\档案学全资源2.0_主包\\01 课程笔记资料\\信息管理概论\\信息管理概论-个人笔记.pdf",
+      "originalId": "019",
+      "size": 1731580,
+      "sha256": "6c507ad0153e7180edf7e3225804c3d0a538a98eb4ccbd208149c6dcdd921391",
+      "pages": 35,
+      "coverSha256": "83773165457014c746995d4ed980e8a8001b6d111cdbe9105eebe1344da687cc"
+    },
+    {
+      "slug": "shu-ju-ku-yuan-li-ji-ying-yong",
+      "file": "shu-ju-ku-yuan-li-ji-ying-yong.pdf",
+      "sourceRelativePath": "01 对外分享\\档案学全资源2.0_主包\\01 课程笔记资料\\数据库原理及应用\\数据库原理及应用-个人笔记.pdf",
+      "originalId": "087",
+      "size": 970931,
+      "sha256": "634b1f6bae2eb7f659d2b20284d6cd32084dbe9b84f1346e73c76ec4aba1920f",
+      "pages": 12,
+      "coverSha256": "40a2a3476f111d136c3b0f5f452a8c0b75d8b995710e8cb2942e88c5aa84f7c1"
+    },
+    {
+      "slug": "shu-ju-ke-xue-dao-lun",
+      "file": "shu-ju-ke-xue-dao-lun.pdf",
+      "sourceRelativePath": "01 对外分享\\档案学全资源2.0_主包\\01 课程笔记资料\\数据科学导论\\数据科学导论-个人笔记.pdf",
+      "originalId": "088",
+      "size": 1460022,
+      "sha256": "8522444a4ea8b2fe7638ab51111c8e8a9d723131e99f883e8921f701beec678c",
+      "pages": 27,
+      "coverSha256": "314b7eb4880bd0e2d930df5ea098464515b73c1a7ecb4697cb8c17ded72afe92"
+    },
+    {
+      "slug": "guan-li-xue-yuan-li",
+      "file": "guan-li-xue-yuan-li.pdf",
+      "sourceRelativePath": "01 对外分享\\档案学全资源2.0_主包\\01 课程笔记资料\\管理学原理\\管理学原理-个人笔记.pdf",
+      "originalId": "127",
+      "size": 976945,
+      "sha256": "f87624972b764729c66e81745f0e0867621edec6890f3b08dca4ed1fb1b1d607",
+      "pages": 22,
+      "coverSha256": "f0f71b983d2c3ecb2f30449b569ed0ab146b238fc84c45a89bf5521404645112"
+    },
+    {
+      "slug": "gong-wen-xie-zuo-yu-guan-li",
+      "file": "gong-wen-xie-zuo-yu-guan-li.pdf",
+      "sourceRelativePath": "01 对外分享\\档案学全资源2.0_主包\\01 课程笔记资料\\公文写作与管理\\公文写作与管理-个人笔记.pdf",
+      "originalId": "035",
+      "size": 253798,
+      "sha256": "ab3279388407624561072f865475c96bf5dd56354ebc53fca639783feac4aa35",
+      "pages": 2,
+      "coverSha256": "da7c9c2c9b8e0a5e91e4e914a3bcc2087c535dbfe246fe4305e46e253dddd643"
+    },
+    {
+      "slug": "da-xue-sheng-chuang-xin-chuang-ye-jiao-yu",
+      "file": "da-xue-sheng-chuang-xin-chuang-ye-jiao-yu.pdf",
+      "sourceRelativePath": "01 对外分享\\档案学全资源2.0_主包\\01 课程笔记资料\\大学生创新创业教育\\大学生创新创业教育-个人笔记.pdf",
+      "originalId": "048",
+      "size": 1116143,
+      "sha256": "8a9665786976688d95d292c7f8891be902afd909453ec5c4b145ba41fde4503b",
+      "pages": 61,
+      "coverSha256": "8d4b6238cd61cc2c7e4e494891b9d577e90f26f152e2568fc03d5508b9c7774d"
+    },
+    {
+      "slug": "da-xue-sheng-xin-li-jian-kang-jiao-yu",
+      "file": "da-xue-sheng-xin-li-jian-kang-jiao-yu.pdf",
+      "sourceRelativePath": "01 对外分享\\档案学全资源2.0_主包\\01 课程笔记资料\\大学生心理健康教育\\大学生心理健康教育-个人笔记.pdf",
+      "originalId": "051",
+      "size": 1121019,
+      "sha256": "4c429a2d31870a6ef06558dc70760c2580dd9e449d369778a804dd9d134d25b3",
+      "pages": 22,
+      "coverSha256": "68edbe9bd0408ae2a1ee3daa3376465c37e7edda87b9724544094cd16963c2e3"
+    },
+    {
+      "slug": "jun-shi-li-lun",
+      "file": "jun-shi-li-lun.pdf",
+      "sourceRelativePath": "01 对外分享\\档案学全资源2.0_主包\\01 课程笔记资料\\军事理论\\军事理论-个人笔记.pdf",
+      "originalId": "047",
+      "size": 1061468,
+      "sha256": "e66810f4c60643492bcbf271358748560be5e34e0fc52b3fc5f004ba677b634a",
+      "pages": 26,
+      "coverSha256": "bc256255464f216b24182fdff3bcae1948b2c421bb742b8855d07577c2fd4816"
+    },
+    {
+      "slug": "mao-gai",
+      "file": "mao-gai.pdf",
+      "sourceRelativePath": "01 对外分享\\档案学全资源2.0_主包\\01 课程笔记资料\\毛泽东思想和中国特色社会主义理论体系概论\\毛概-个人笔记.pdf",
+      "originalId": "096",
+      "size": 2894052,
+      "sha256": "c02329fb1cd566d795ca333a695d9a44c77bb60c2ea086df81a511efece89da8",
+      "pages": 4,
+      "coverSha256": "582d2bf754c9e730ac48261362e49a535071fcd4bf6087e10adfd11190f2d879"
+    }
+  ]
+}

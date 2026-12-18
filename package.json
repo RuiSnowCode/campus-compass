@@ -1,0 +1,26 @@
+{
+  "name": "campus-compass",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "学径 —— 一个面向档案学专业同学的个人学习与校园信息导航静态网站。",
+  "scripts": {
+    "content": "node scripts/build-content.mjs",
+    "predev": "npm run content",
+    "dev": "vitepress dev docs --host 127.0.0.1",
+    "prebuild": "npm run content",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs --host 127.0.0.1 --port 4173",
+    "check:content": "node tests/check-content.mjs",
+    "test:site": "node tests/check-site.mjs",
+    "test:subpath": "node tests/check-subpath.mjs",
+    "test": "npm run build && node tests/check-content.mjs && node tests/check-site.mjs"
+  },
+  "devDependencies": {
+    "gray-matter": "^4.0.3",
+    "markdown-it": "^14.1.0",
+    "pdfjs-dist": "^4.10.38",
+    "playwright-core": "^1.55.0",
+    "vitepress": "^1.6.4"
+  }
+}

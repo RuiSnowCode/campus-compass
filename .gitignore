@@ -1,0 +1,20 @@
+node_modules/
+
+# VitePress build caches and output
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+
+# Generated from the Markdown content on every dev/build
+docs/.vitepress/data/content.json
+docs/public/search-index.json
+# docs/notes 下除 index.md 外都是按 PDF 目录生成的页面壳
+docs/notes/*.md
+!docs/notes/index.md
+
+# Browser test artifacts
+tests/output/
+
+# Local system files
+.DS_Store
+Thumbs.db
+*.log
