@@ -34,7 +34,9 @@ const recent = computed(() => {
 
 const entries = computed(() => [
   {
+    key: 'notes',
     num: '01',
+    icon: 'book',
     label: '个人笔记',
     en: 'THE NOTEBOOK',
     description: '按课程归档的个人笔记 PDF。原文保持原样，可以在线翻阅，也可以下载留存。',
@@ -42,7 +44,9 @@ const entries = computed(() => [
     href: '/notes/',
   },
   {
+    key: 'guides',
     num: '02',
+    icon: 'compass',
     label: '攻略指南',
     en: 'CAMPUS FIELD NOTES',
     description: '选课、项目申报等校园事务的实操卡片。把适用对象、时间参考和常见坑一次写清楚。',
@@ -50,7 +54,9 @@ const entries = computed(() => [
     href: '/guides/',
   },
   {
+    key: 'links',
     num: '03',
+    icon: 'link',
     label: '链接索引',
     en: 'THE DIRECTORY',
     description: '常用公开入口的地图。网址直接打开新标签页，公众号名称可以一键复制。',
@@ -120,10 +126,10 @@ const entries = computed(() => [
         <p>不知道该从哪儿开始？按你此刻要解决的问题选。</p>
       </header>
       <div class="entry-grid">
-        <a v-for="entry in entries" :key="entry.href" class="entry-card" :href="withBase(entry.href)">
+        <a v-for="entry in entries" :key="entry.href" class="entry-card" :class="'entry-card--' + entry.key" :href="withBase(entry.href)">
           <div class="entry-card__top">
-            <span>{{ entry.num }}</span>
-            <UiIcon name="arrow-up-right" :size="19" />
+            <span class="entry-card__icon"><UiIcon :name="entry.icon" :size="22" /></span>
+            <span class="entry-card__num">{{ entry.num }}</span>
           </div>
           <p class="entry-card__en">{{ entry.en }}</p>
           <h3>{{ entry.label }}</h3>
@@ -164,8 +170,8 @@ const entries = computed(() => [
 
     <div v-if="content.hasSamples" class="shell">
       <p class="sample-strip">
-        <span>示例内容</span>
-        攻略与链接中的示例条目仅用于演示版式，不构成真实政策、截止时间或官方入口。确认后请替换内容，并移除对应条目的 <code>sample: true</code> 标记
+        <span class="sample-strip__label">示例内容</span>
+        <span class="sample-strip__copy">攻略与链接中的示例条目仅用于演示版式，不构成真实政策、截止时间或官方入口。确认后请替换为你自己的真实内容；示例攻略请同时移除 <code>sample: true</code> 标记。</span>
       </p>
     </div>
   </div>

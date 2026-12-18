@@ -900,7 +900,7 @@ svg {
   line-height: 1.85;
 }
 
-.sample-strip > span {
+.sample-strip > .sample-strip__label {
   flex: none;
   margin-top: 2px;
   padding: 1px 7px;
@@ -925,6 +925,11 @@ svg {
 
 .sample-strip code {
   white-space: nowrap;
+}
+
+.sample-strip__copy {
+  flex: 1;
+  min-width: 0;
 }
 
 /* ───────────────────────────── 列表页共用 ───────────────────────────── */

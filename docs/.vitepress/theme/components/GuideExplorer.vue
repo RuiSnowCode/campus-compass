@@ -16,7 +16,7 @@ const filteredGuides = computed(() => {
 </script>
 
 <template>
-  <div class="page-section">
+  <div class="page-section guides-page">
     <header class="shell page-heading">
       <p class="eyebrow"><span class="eyebrow__num">02</span> CAMPUS FIELD NOTES</p>
       <h1 class="page-heading__title">攻略指南</h1>
@@ -24,6 +24,7 @@ const filteredGuides = computed(() => {
         把校园里那些“早知道就好了”的事，写成能照着做的卡片。<br />
         适用对象、往年时间、准备事项、操作门槛和常见坑，一次写清。
       </p>
+      <span class="page-heading__script" aria-hidden="true">Field Notes</span>
     </header>
 
     <section class="shell guide-library" aria-labelledby="guides-filter-title">

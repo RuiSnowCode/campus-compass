@@ -48,7 +48,12 @@ function watchPage(page, label) {
   })
   page.on('pageerror', (error) => problems.push(`${label}: pageerror: ${error.message}`))
   page.on('requestfailed', (request) => {
-    if (request.url().startsWith(BASE)) problems.push(`${label}: request failed: ${request.url()}`)
+    if (!request.url().startsWith(BASE)) return
+    // 离开 PDF 阅读页或关闭内嵌框架时，浏览器会取消尚未完成的资源请求；
+    // 这是正常导航行为，不是页面错误。
+    const reason = request.failure()?.errorText || ''
+    if (/ERR_ABORTED/i.test(reason)) return
+    problems.push(`${label}: request failed: ${request.url()} (${reason})`)
   })
 }
 
@@ -238,7 +243,6 @@ try {
   const pdfResponse = await fetch(BASE + '/files/notes/dang-an-xue-gai-lun.pdf')
   const pdfBytes = Buffer.from(await pdfResponse.arrayBuffer())
   check('服务器返回真实 PDF 文件（HTTP 200、application/pdf、字节数一致）', pdfResponse.status === 200 && (pdfResponse.headers.get('content-type') || '').includes('application/pdf') && pdfBytes.length === 991792 && pdfBytes.subarray(0, 5).toString('ascii') === '%PDF-')
-
   const pdfPopupPromise = desktop.waitForEvent('page')
   await openPdfLink.click()
   const pdfPopup = await pdfPopupPromise
@@ -252,13 +256,18 @@ try {
   check('点击「下载 PDF」触发下载并使用中文文件名', download.suggestedFilename() === '档案学概论 - 个人笔记.pdf', download.suggestedFilename())
   await download.cancel().catch(() => {})
 
-  await snapshotFullPage(page, path.join(PREVIEW, 'desktop-note.png'))
-
   // 抽查一份长标题、4 页、学期为“大二春季”的笔记，确认元数据不是写死的。
   await go(page, '/notes/mao-gai.html', '毛概笔记阅读页')
   check('长标题笔记标题完整显示', squish(await page.locator('.pdf-note__header h1').innerText()) === '毛泽东思想和中国特色社会主义理论体系概论')
   check('不同笔记的学期、页数各自正确', norm(await page.locator('.meta-bar').innerText()).includes('大二春季') && norm(await page.locator('.pdf-actions__spec').innerText()).includes('4 页'))
   await go(page, '/notes/dang-an-xue-gai-lun.html', '桌面端返回档案学概论')
+  // 内嵌 PDF 是浏览器原生插件渲染的。在全新页面里直接打开并等其完成首屏绘制后截图；
+  // 在经历过新标签/下载的旧页面上截图，无头 Chrome 可能把插件内容丢掉。
+  const previewPage = await desktop.newPage()
+  await previewPage.goto(BASE + '/notes/dang-an-xue-gai-lun.html', { waitUntil: 'networkidle' })
+  await previewPage.waitForTimeout(800)
+  await previewPage.screenshot({ path: path.join(PREVIEW, 'desktop-note.png'), fullPage: true })
+  await previewPage.close()
 
   console.log('\n▸ 攻略列表：固定结构、提示与分类筛选')
   watchPage(page, 'desktop-guides')

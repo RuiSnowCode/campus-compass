@@ -59,5 +59,16 @@ defineProps({
       <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z" />
       <path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20" />
     </template>
+    <template v-else-if="name === 'compass'">
+      <circle cx="12" cy="12" r="9" />
+      <path d="m15.4 8.6-2 4.8-4.8 2 2-4.8z" />
+    </template>
+    <template v-else-if="name === 'link'">
+      <path d="M10 13a4 4 0 0 0 5.7 0l2.3-2.3a4 4 0 0 0-5.7-5.7L11 6.3" />
+      <path d="M14 11a4 4 0 0 0-5.7 0L6 13.3a4 4 0 0 0 5.7 5.7l1.3-1.3" />
+    </template>
+    <template v-else-if="name === 'arrow-down'">
+      <path d="M12 5v14M6 13l6 6 6-6" />
+    </template>
   </svg>
 </template>

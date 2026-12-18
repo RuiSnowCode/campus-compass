@@ -27,7 +27,7 @@ const latestUpdated = computed(() =>
 </script>
 
 <template>
-  <div class="page-section">
+  <div class="page-section notes-page">
     <header class="shell page-heading">
       <p class="eyebrow"><span class="eyebrow__num">01</span> THE NOTEBOOK</p>
       <h1 class="page-heading__title">个人笔记</h1>
@@ -35,6 +35,7 @@ const latestUpdated = computed(() =>
         按课程整理的 {{ content.counts.notes }} 份个人笔记，原文保持 PDF 原样。<br />
         按学习方向筛选，点开即可在线阅读；每一份都可以在新标签页打开或下载留存。
       </p>
+      <span class="page-heading__script" aria-hidden="true">Notebook</span>
     </header>
 
     <section class="shell library" aria-labelledby="notes-filter-title">

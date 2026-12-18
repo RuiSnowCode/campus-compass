@@ -28,7 +28,8 @@ const navItems = [
     <div class="shell footer-main">
       <div class="footer-note">
         <p class="eyebrow eyebrow--light">A NOTE BEFORE YOU GO</p>
-        <p>本站仅收录个人原创笔记与公开信息索引，具体政策与截止时间以官方最新通知为准。</p>
+        <p class="footer-motto">知所从来，<em>方明所往。</em></p>
+        <p class="footer-disclaimer">本站仅收录个人原创笔记与公开信息索引，具体政策与截止时间以官方最新通知为准。</p>
       </div>
       <dl class="footer-meta">
         <div>

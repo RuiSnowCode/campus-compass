@@ -29,7 +29,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <div class="page-section">
+  <div class="page-section links-page">
     <header class="shell page-heading">
       <p class="eyebrow"><span class="eyebrow__num">03</span> THE DIRECTORY</p>
       <h1 class="page-heading__title">链接索引</h1>
@@ -37,6 +37,7 @@ onBeforeUnmount(() => {
         按用途分组的常用公开入口地图。只做索引和跳转，不托管大文件。<br />
         网址在新标签页打开；公众号等非网址入口，点一下就能复制名称。
       </p>
+      <span class="page-heading__script" aria-hidden="true">Directory</span>
     </header>
 
     <div class="shell link-library">

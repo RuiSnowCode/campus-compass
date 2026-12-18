@@ -341,7 +341,7 @@ onBeforeUnmount(() => {
         <template v-else-if="!tokens.length">
           <div class="search-suggest">
             <p class="search-suggest__title">输入关键词，同时搜索三个板块。</p>
-            <p class="search-suggest__desc">笔记的标题和正文、攻略的固定字段和步骤、链接的名称与用途都会参与匹配。</p>
+            <p class="search-suggest__desc">笔记的标题、课程、方向与页数，攻略的固定字段和步骤，链接的名称与用途都会参与匹配。</p>
             <div v-if="suggestions.length" class="search-suggest__try">
               <span>可以试试</span>
               <button v-for="term in suggestions" :key="term" type="button" @click="applySuggestion(term)">
@@ -396,7 +396,7 @@ onBeforeUnmount(() => {
 
         <div v-else class="search-empty">
           <p class="search-empty__title">没有找到「{{ query.trim() }}」</p>
-          <p>试试更短的关键词，或换一个说法。比如只搜“选课”“全宗”或“教务”。</p>
+          <p>试试更短的关键词，或换一个说法。比如只搜“选课”“核心”或“教务”。</p>
           <button type="button" class="search-retry" @click="resetQuery">清空关键词</button>
         </div>
       </div>
